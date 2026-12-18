@@ -1,151 +1,270 @@
-<!-- HEADER -->
-<h1 align="center">👋 Hi, I'm <span style="color:#6aa9ff">KRISHNA KUMAR GUPTA</span></h1>
+
+<!-- ================= HEADER ================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0026,100:4b0082&height=220&section=header&text=KRISHNA%20KUMAR%20GUPTA&fontSize=38&fontColor=ffffff&animation=fadeIn" width="100%"/>
+</p>
 
 <h3 align="center">
-Machine Learning • Deep Learning  • GenAI  • Computer Vision • Python Developer • Real-Time AI Systems
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=BB86FC&center=true&vCenter=true&width=850&lines=Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Computer+Vision+%7C+Real-Time+AI;Building+Intelligent+AI+Systems" />
 </h3>
 
-<div align="center">
-  <img src="https://github.com/rajput-hemant/rajput-hemant/blob/master/robot.gif" width="220">
-  <br><br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=krishnagupta7171&label=Profile%20Views&color=BB86FC&style=flat" />
+</p>
 
-  <a href="https://www.linkedin.com/in/krishna-gupta-6ab35518a/"><img src="https://img.shields.io/badge/LinkedIn-Krishna_Kumar_Gupta-0A66C2?style=for-the-badge&logo=linkedin"></a>
-  <a href="mailto:krishnagupta96321@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"></a>
-  <img src="https://img.shields.io/badge/Status-Active%20Developer-2ecc71?style=for-the-badge">
-</div>
-
----
-
----
-
-## 🚀 About Me
-I am a Computer Science undergraduate with a strong interest in Machine Learning, Deep Learning, GenAi, Computer Vision, and real-time system development. I focus on understanding how algorithms perform in practical environments and enjoy building solutions that are both reliable and efficient.
-
-My work reflects a balanced approach between theoretical understanding and hands-on implementation. I value structured problem-solving, clean architecture, and writing code that is maintainable, scalable, and performance-oriented. I am particularly interested in how perception systems operate under real-world constraints and how model behavior can be improved through careful optimization and pipeline design.
-
-### Current Focus Areas
-- Real-time tracking reliability using motion prediction and spatial–temporal analysis  
-- Building optimized ML and CV workflows with clean modular design  
-- Enhancing robustness and consistency in real-time computer vision pipelines  
-
-### Core Strengths
-- Strong analytical and implementation skills  
-- Ability to design clear, organized, and efficient pipelines  
-- Commitment to continuous learning and professional development  
-
-
-## 🛠 Tech Stack & Tools
-
-### **Languages**
-🟦 Python · 🟪 C/C++ · 🟩 SQL  
-
-### **Computer Vision & ML**
-OpenCV · MediaPipe · TensorFlow · PyTorch  
-YOLOv8 · Keras · scikit-learn · XGBoost · LightGBM  
-
-### **Data & Visualization**
-NumPy · Pandas · Matplotlib · Seaborn · Power BI  
-
-### **Dev Tools**
-Git · GitHub · VS Code · PyCharm · Jupyter Notebook · Anaconda  
+<p align="center">
+  <a href="https://www.linkedin.com/in/krishna-gupta-6ab35518a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:krishnagupta96321@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+  </a>
+  <a href="https://github.com/krishnagupta7171">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
 ---
 
-## ⭐ Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🤖 Current Focus
+
+- 🧠 Generative AI & Agentic AI
+- 🔗 Adaptive Graph RAG Systems
+- 👁️ Real-Time Computer Vision
+- ⚙️ ML Model Optimization
+- 🚀 MLOps & AI Deployment
 
 ---
 
-### 🔹 **AI-Based Virtual Mouse**  
-**Python · MediaPipe · OpenCV · PyAutoGUI · Pycaw**
+## 🛠️ Tech Stack
 
-A real-time gesture-driven virtual mouse offering:
+**Languages**
 
-- 🖱️ Gesture-based clicking & navigation  
-- 🔍 Pinch-to-zoom + pinch-to-mute  
-- 🔊 System volume control  
-- ⚡ Smooth hand-tracking and low-latency display  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-🔗 **Repo:** https://github.com/krishnagupta7171/AI-Mouse.git
+**AI / Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square)
+
+**GenAI & LLMs**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5A2D82?style=flat-square)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**Computer Vision**
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
+
+**Tools & Deployment**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 ---
 
-### 🔹 **Real-Time Face Recognition & Persistent Tracking**  
-**Python · OpenCV · face_recognition · NumPy · YOLOv8**
+## 🧩 Engineering Principles
 
-A robust multi-user tracking solution with:
+- 🎯 Build for real-world constraints
+- 🧠 Understand before optimizing
+- ⚡ Prioritize performance and reliability
+- 🔬 Validate through experimentation
+- 🚀 Design modular and scalable systems
 
-- 🔐 Persistent identity mapping  
-- 🎯 Dynamic thresholding + vector similarity  
-- 🤖 Hybrid face+body tracking via YOLOv8  
-- 📈 Motion prediction & spatial-temporal matching  
+</td>
 
-🔗 **Repo:** https://github.com/krishnagupta7171/Real-Time-Face-Recognition-Tracking.git
+<td width="50%" valign="top">
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=krishnagupta7171&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" width="100%"/>
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnagupta7171&theme=midnight-purple&hide_border=true" width="100%"/>
+</p>
+
+## 🍩 Top Languages (Repositories)
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=krishnagupta7171&theme=midnight_purple" width="100%"/>
+</p>
+
+## 💻 Top Languages (Commits)
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=krishnagupta7171&theme=midnight_purple" width="100%"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔗 Adaptive Graph RAG System
+
+**LangGraph · Gemini · ChromaDB · HuggingFace**
+
+- 9-node cyclic LangGraph workflow.
+- Supports parsing of 12 file formats.
+- Adaptive routing between document QA and web search.
+- Document grading and retrieval evaluation.
+
+[View Repository](https://github.com/krishnagupta7171/rag-ai)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 TalentScope AI
+
+**Python · LangGraph · Gemini · Streamlit**
+
+- Agentic job-market intelligence system.
+- Structured hiring requirement extraction.
+- Clarification and search planning workflow.
+- Adzuna API integration for job discovery.
+
+[View Repository](https://github.com/krishnagupta7171/TalentScope-AI)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🖱️ AI-Based Virtual Mouse
+
+**Python · MediaPipe · OpenCV · PyAutoGUI**
+
+- Gesture-controlled cursor navigation.
+- Pinch-based interaction.
+- System volume control.
+- Real-time hand tracking.
+
+[View Repository](https://github.com/krishnagupta7171/AI-Mouse)
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ Real-Time Face Recognition & Tracking
+
+**Python · OpenCV · YOLOv8 · NumPy**
+
+- Persistent identity mapping.
+- Face and body tracking.
+- Dynamic thresholding and vector similarity.
+- Motion prediction and spatial-temporal matching.
+
+[View Repository](https://github.com/krishnagupta7171/Real-Time-Face-Recognition-Tracking)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 💼 Experience
 
-### **AI/ML Intern — GoPool (Jul 2025 – Sep 2025)**  
-Worked on a real-time ML-driven fitness analytics pipeline.
+### AI/ML Intern — GoPool
+**July 2025 – September 2025**
 
-- ⚙️ Built real-time pose detection + feedback pipeline  
-- 🧠 Developed LSTM-based activity classifier  
-- 🔄 Designed dual-stream CV processing (video + frame)  
-- 🦾 Implemented joint-angle repetition tracking  
-- 📈 Ensured efficiency, stability & modular code structure  
-
----
-
-## 📊 Analytics & Dashboards
-
-<div align="center">
-
-### 🔵 **Performance Dashboard**
-<img src="https://github-readme-stats.vercel.app/api?username=krishnagupta7171&theme=tokyonight&show_icons=true" height="170">
-
-### 🟣 **Contribution Dynamics**
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnagupta7171&theme=tokyonight" height="170">
-
-### 🔵 **Language Usage**
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnagupta7171&layout=compact&theme=tokyonight" height="170">
-
-</div>
+- Developed real-time pose detection and feedback pipelines.
+- Built an LSTM-based activity recognition model.
+- Implemented dual-stream computer vision processing.
+- Developed joint-angle-based repetition tracking.
+- Improved pipeline modularity and runtime reliability.
 
 ---
 
-## 🏅 Achievements
+## 🎓 Education
 
-- 🟦 **LeetCode Max Rating:** 1763 → *Top 15%*  
-- 🟪 **CodeChef:** 2★ | Max Rating 1585 | AIR 316 / 13,000+  
-- 🥉 **SIH 2024 Internal Hackathon:** Second Runner-Up  
-- 📚 Solved **350+ coding problems** across platforms  
+**Indian Institute of Information Technology, Bhagalpur**
+
+B.Tech — Computer Science and Engineering
+
+2023 – 2027
 
 ---
 
-## 🎭 Extra-Curricular
+## 🏆 Achievements
 
-### **Active Member — Literature Club, IIIT Bhagalpur**
-- Participated in debates, open mics, and reading sessions  
-- Assisted in organizing club events & stage activities  
+- 🟦 LeetCode: Maximum Rating **1787** — Top 15%.
+- 🟪 CodeChef: **2★**, Maximum Rating **1585**.
+- 🥈 SIH 2024 Internal Hackathon — Second Runner-Up.
+- 💻 Solved **350+** coding problems across platforms.
+- 🏅 Three-time intra-college esports winner (2023–2025).
 
 ---
 
 ## 🤝 Collaboration
 
-I'm open to contributions and collaborations in:
+Interested in collaborating on:
 
-- Computer Vision  
-- Machine Learning  
-- Gesture-based AI systems  
-- Intelligent tracking pipelines  
-- Real-time Python-based automation  
+- Generative AI and Agentic Systems
+- Retrieval-Augmented Generation
+- Computer Vision and Object Tracking
+- Machine Learning and Predictive Analytics
+- MLOps and Scalable AI Applications
 
-Feel free to reach out — I enjoy building meaningful AI systems with great teams.
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
 
 ---
 
-<div align="center">
+## 🏆 GitHub Trophies
 
-✨ *Thanks for visiting! Explore my repositories & feel free to connect.* ✨  
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=krishnagupta7171&theme=tokyonight&no-frame=true&no-bg=true&column=7"/>
+</p>
 
-</div>
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnagupta7171&theme=react-dark&bg_color=0D1117&color=BB86FC&line=BB86FC&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/krishnagupta7171/krishnagupta7171/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4b0082,100:1a0026&height=120&section=footer"/>
+</p>
+
+<p align="center">
+  ✨ Thanks for visiting! Let's build something impactful together. ✨
+</p>
